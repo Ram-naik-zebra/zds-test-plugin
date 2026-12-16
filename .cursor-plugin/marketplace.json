@@ -1,0 +1,13 @@
+{
+  "name": "zds-test-plugin",
+  "owner": { "name": "Test" },
+  "metadata": { "description": "Multi-client test marketplace (ZDS-style layout)" },
+  "plugins": [
+    {
+      "name": "zds-test-plugin",
+      "source": "build/build-plugin",
+      "description": "Multi-client test plugin",
+      "category": "development"
+    }
+  ]
+}

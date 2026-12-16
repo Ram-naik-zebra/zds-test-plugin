@@ -1,0 +1,18 @@
+{
+  "name": "zds-test-plugin",
+  "owner": { "name": "Test" },
+  "metadata": { "description": "Multi-client test marketplace (ZDS-style layout)" },
+  "plugins": [
+    {
+      "name": "zds-test-plugin",
+      "source": {
+        "source": "git-subdir",
+        "url": "git@github.com:Ram-naik-zebra/zds-test-plugin.git",
+        "path": "build/build-plugin",
+        "ref": "test-v0.1.0"
+      },
+      "description": "Multi-client test plugin",
+      "category": "development"
+    }
+  ]
+}
