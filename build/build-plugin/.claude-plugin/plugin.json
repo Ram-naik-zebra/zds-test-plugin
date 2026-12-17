@@ -1,5 +1,0 @@
-{
-  "name": "zds-test-plugin",
-  "version": "0.1.0",
-  "description": "Multi-client test plugin (Cursor, Copilot, Claude) in a ZDS-style layout"
-}
