@@ -5,7 +5,12 @@
   "plugins": [
     {
       "name": "zds-test-plugin",
-      "source": "build/build-plugin",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Ram-naik-zebra/zds-test-plugin.git",
+        "path": "build/build-plugin",
+        "ref": "test-v0.1.0"
+      },
       "description": "Multi-client test plugin",
       "category": "development"
     }
